@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.gif" width="700" alt="Pixel desk robot: Hi! I'm Ozan, welcome to my GitHub. I build websites and robots, and code at my desk.">
+  <img src="./banner.gif" width="700" alt="Pixel desk robot: Hi! I'm Ozan, welcome to my GitHub. I build websites and robots, code at my desk, and love drones.">
 </p>
 
 Computer Engineering student at Doğuş University, based in Istanbul.\
@@ -19,7 +19,8 @@ MiniFS: a small FAT and inode based file system in C. I worked on inodes and fil
 
 **Next up**
 
-Desk Buddy, a small wheeled robot that drives around my desk
+Desk Buddy, a small wheeled robot that drives around my desk\
+A palm-sized mini drone, because I love drones
 
 **Tools**
 
