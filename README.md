@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.gif" width="700" alt="Pixel desk robot: Hi! I'm Ozan, welcome to my GitHub. I build websites and robots, code at my desk, and love drones.">
+   <img src="https://raw.githubusercontent.com/oznvcn/oznvcn/main/banner.gif?v=2" width="700" alt="Pixel robot and a mini drone: Hi! I'm Ozan, welcome to my GitHub.">
 </p>
 
 Computer Engineering student at Doğuş University, based in Istanbul.\
