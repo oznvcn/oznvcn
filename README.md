@@ -1,16 +1,26 @@
-## Hi there 👋
+<p align="center">
+  <img src="./banner.gif" width="700" alt="Pixel desk robot: Hi! I'm Ozan, welcome to my GitHub. I build websites and robots, and code at my desk.">
+</p>
 
-<!--
-**oznvcn/oznvcn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student at Doğuş University, based in Istanbul.\
+I build websites, work with data and systems, and I'm getting into robotics.
 
-Here are some ideas to get you started:
+**Experience**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+IT Support, part-time at Cactus Bilişim (Dec 2024 – Sep 2025, Oct 2026 – present)\
+IT Intern at Kale Group (summer 2026): built a prototype portal where employees choose their yearly benefits, with a separate HR panel, in React and TypeScript
+
+**Projects**
+
+[perlafoodie.com.tr](https://perlafoodie.com.tr): a recipe site with its own admin panel, designed and built for an Instagram food page\
+Learned Query Cost Estimation: predicting PostgreSQL query times with machine learning. I built the Docker setup and the measurement pipeline (team of 3)\
+MiniFS: a small FAT and inode based file system in C. I worked on inodes and file operations (team of 3)\
+[University Decision Hub](https://github.com/Aygul1022/University-Decision-Hub): a course and instructor review site in ASP.NET Core (team of 3)
+
+**Next up**
+
+Desk Buddy, a small wheeled robot that drives around my desk
+
+**Tools**
+
+C · Python · TypeScript · React · ASP.NET Core · PostgreSQL · Docker · Git
